@@ -218,3 +218,6 @@ h2{font-size:26px}.ring:not(.menu-toggle){width:39px;height:39px;font-size:16px}
 @media(min-width:951px) and (max-width:1150px){.s2{left:-6%;top:45%}}
 @media(min-width:801px) and (max-width:1040px){.contact h2{max-width:80%}.helper{width:105px;top:-48px}}
 @media(min-width:561px) and (max-width:800px){.person{width:136%;bottom:-30%}}
+
+.support-mail{min-width:0;display:inline-block;overflow-wrap:anywhere;color:#084d50;text-decoration:underline;text-underline-offset:.21em;line-height:1.6;padding-block:7px}
+.support-mail:hover{color:var(--red)}
